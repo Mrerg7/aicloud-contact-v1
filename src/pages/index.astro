@@ -24,17 +24,16 @@ const heroBgImage = 'https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/dde4b214-5
             url: 'https://aicloud.contact/',
           },
           {
-            '@type': 'Product',
-            name: 'aicloud.contact Domain',
-            description: 'Premium domain name for artificial intelligence infrastructure, cloud platforms, and enterprise AI services. A meaningful .contact domain at the intersection of AI and cloud computing.',
-            offers: {
-              '@type': 'Offer',
-              availability: 'https://schema.org/InStock',
-              price: '5555',
-              priceCurrency: 'USD',
-              url: 'https://aicloud.contact/',
-              businessFunction: 'https://schema.org/Sell',
-            },
+            '@type': 'WebPage',
+            name: title,
+            description: description,
+            url: 'https://aicloud.contact/',
+          },
+          {
+            '@type': 'Thing',
+            name: 'aicloud.contact',
+            description: 'Exact-match .contact domain registration for AI and cloud infrastructure. Serious offers considered via sales@desertrich.com.',
+            url: 'https://aicloud.contact/',
           },
         ],
       }}
@@ -269,8 +268,7 @@ const heroBgImage = 'https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/dde4b214-5
       <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-y-8">
         <div>
           <div class="flex items-baseline gap-x-2">
-            <span class="text-7xl font-semibold tracking-tighter">$5,555</span>
-            <span class="text-white/50 text-xl">USD</span>
+            <span class="text-4xl md:text-5xl font-semibold tracking-tight">Serious offers considered</span>
           </div>
           <p class="mt-1 text-white/60">One-time acquisition &bull; Full ownership &amp; instant transfer</p>
 
@@ -285,7 +283,7 @@ const heroBgImage = 'https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/dde4b214-5
               <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
               </svg>
-              <span>Escrow.com protected transaction</span>
+              <span>Transfer through an escrow provider chosen by buyer and seller</span>
             </div>
           </div>
         </div>
@@ -297,7 +295,7 @@ const heroBgImage = 'https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/dde4b214-5
           >
             Begin Acquisition
           </a>
-          <p class="text-xs text-white/50 mt-3 md:mt-2">Serious buyers only. Flexible terms available.</p>
+          <p class="text-xs text-white/50 mt-3 md:mt-2">Domain registration only. Serious offers considered.</p>
         </div>
       </div>
     </div>
@@ -319,60 +317,16 @@ const heroBgImage = 'https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/dde4b214-5
       </div>
 
       <!-- Form -->
-      <form id="inquiry-form" class="glass rounded-3xl p-8 md:p-10 border border-white/10 space-y-6">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-          <div>
-            <label class="block text-xs tracking-widest font-medium text-white/60 mb-1.5" for="name">FULL NAME</label>
-            <input type="text" id="name" required
-                   class="form-input w-full bg-white/5 border border-white/15 rounded-2xl px-5 py-3.5 text-white placeholder:text-white/40" />
-          </div>
-          <div>
-            <label class="block text-xs tracking-widest font-medium text-white/60 mb-1.5" for="email">EMAIL ADDRESS</label>
-            <input type="email" id="email" required
-                   class="form-input w-full bg-white/5 border border-white/15 rounded-2xl px-5 py-3.5 text-white placeholder:text-white/40" />
-          </div>
+      <div class="glass rounded-3xl p-8 md:p-10 border border-white/10 text-center space-y-5">
+        <p class="text-white/80 text-base leading-relaxed">
+          Send your confidential offer directly by email. Only the <strong class="text-white">aicloud.contact</strong> domain registration is offered for sale, with transfer completed through an escrow provider chosen by buyer and seller.
+        </p>
+        <div class="pt-2">
+          <a href="mailto:sales@desertrich.com?subject=Offer%3A%20aicloud.contact" class="inline-flex items-center justify-center px-10 py-4 rounded-3xl bg-white font-semibold text-[#0a0a0f] text-lg hover:bg-white/90 transition-all">
+            Email sales@desertrich.com
+          </a>
         </div>
-
-        <div>
-          <label class="block text-xs tracking-widest font-medium text-white/60 mb-1.5" for="org">ORGANIZATION OR INTENDED USE (OPTIONAL)</label>
-          <input type="text" id="org"
-                 class="form-input w-full bg-white/5 border border-white/15 rounded-2xl px-5 py-3.5 text-white placeholder:text-white/40" />
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-          <div>
-            <label class="block text-xs tracking-widest font-medium text-white/60 mb-1.5" for="offer">YOUR OFFER (OPTIONAL)</label>
-            <div class="relative">
-              <span class="absolute left-5 top-1/2 -translate-y-1/2 text-white/40">$</span>
-              <input type="text" id="offer" placeholder="5555"
-                     class="form-input w-full bg-white/5 border border-white/15 rounded-2xl pl-8 pr-5 py-3.5 text-white placeholder:text-white/40" />
-            </div>
-          </div>
-          <div>
-            <label class="block text-xs tracking-widest font-medium text-white/60 mb-1.5" for="timeline">TIMELINE</label>
-            <select id="timeline" class="form-input w-full bg-white/5 border border-white/15 rounded-2xl px-5 py-[15px] text-white">
-              <option value="" class="bg-[#1a1a2e]">Select preferred timeline</option>
-              <option value="immediate" class="bg-[#1a1a2e]">Immediate (within 7 days)</option>
-              <option value="2weeks" class="bg-[#1a1a2e]">Within 2 weeks</option>
-              <option value="month" class="bg-[#1a1a2e]">Within 30 days</option>
-              <option value="flexible" class="bg-[#1a1a2e]">Flexible / exploring</option>
-            </select>
-          </div>
-        </div>
-
-        <div>
-          <label class="block text-xs tracking-widest font-medium text-white/60 mb-1.5" for="message">MESSAGE OR QUESTIONS</label>
-          <textarea id="message" rows="4" placeholder="What is your vision for aicloud.contact?"
-                    class="form-input w-full bg-white/5 border border-white/15 rounded-3xl px-5 py-4 text-white placeholder:text-white/40 resize-y min-h-[110px]"></textarea>
-        </div>
-
-        <button type="submit"
-                class="w-full py-4 rounded-3xl bg-gradient-to-r from-[#22f5ff] to-[#a855f7] font-semibold text-[#0a0a0f] text-lg tracking-[-0.2px] active:scale-[0.985] transition-all hover:brightness-105">
-          Submit Secure Inquiry
-        </button>
-
-        <p class="text-center text-[10px] text-white/50 tracking-wide">Your information is kept confidential. All transactions protected via escrow.</p>
-      </form>
+      </div>
 
       <!-- Success Message (hidden by default) -->
       <div id="success-message" class="hidden mt-6 glass rounded-3xl p-8 border border-emerald-400/30 text-center">
@@ -393,7 +347,7 @@ const heroBgImage = 'https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/dde4b214-5
   <!-- Trust / Footer Bar -->
   <div class="border-t border-white/10 py-5">
     <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-y-3 text-xs text-white/50">
-      <div>Transactions secured via <span class="font-medium text-white/70">Escrow.com</span> &bull; Premium domain brokerage</div>
+      <div>Transfer through an escrow provider chosen by buyer and seller &bull; Premium domain brokerage</div>
       <div>&copy; 2026 aicloud.contact &bull; All rights reserved</div>
     </div>
   </div>
